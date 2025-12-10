@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Pharmacy Order</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>?? Order Management System</h1>
+    </header>
+
+    <main class="dashboard-container">
+        
+        <section class="product-catalog">
+            <h2>Product Catalog</h2>
+
+            <div class="product-card">
+                <div class="product-info">
+                    <p class="label">Product Name:</p>
+                    <p class="value name">Aspirin 500mg (100ct)</p>
+                </div>
+                <div class="product-info">
+                    <p class="label">Unit Price:</p>
+                    <p class="value price">$12.50</p>
+                </div>
+                <div class="product-info">
+                    <p class="label">Availability:</p>
+                    <span class="status available">In Stock</span>
+                </div>
+                <button class="action-btn add-to-cart">Add</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-info">
+                    <p class="label">Product Name:</p>
+                    <p class="value name">Pediatric Syrup (120ml)</p>
+                </div>
+                <div class="product-info">
+                    <p class="label">Unit Price:</p>
+                    <p class="value price">$8.99</p>
+                </div>
+                <div class="product-info">
+                    <p class="label">Availability:</p>
+                    <span class="status low-stock">Low Stock</span>
+                </div>
+                <button class="action-btn add-to-cart">Add</button>
+            </div>
+
+            <div class="product-card out-of-stock-card">
+                <div class="product-info">
+                    <p class="label">Product Name:</p>
+                    <p class="value name">Vitamin D3 Tabs (1000IU)</p>
+                </div>
+                <div class="product-info">
+                    <p class="label">Unit Price:</p>
+                    <p class="value price">$25.00</p>
+                </div>
+                <div class="product-info">
+                    <p class="label">Availability:</p>
+                    <span class="status out-of-stock">Out of Stock</span>
+                </div>
+                <button class="action-btn disabled-btn" disabled>Unavailable</button>
+            </div>
+
+        </section>
+
+        <aside class="order-summary">
+            <h2>?? Order Summary</h2>
+            
+            <div class="order-line">
+                <p>Aspirin 500mg x 2</p>
+                <p class="price-value">$25.00</p>
+            </div>
+            <div class="order-line">
+                <p>Pediatric Syrup x 1</p>
+                <p class="price-value">$8.99</p>
+            </div>
+
+            <hr>
+            
+            <div class="order-total-block">
+                <p class="total-label">Subtotal:</p>
+                <p class="total-value">$33.99</p>
+            </div>
+            <div class="order-total-block final-total">
+                <p class="total-label">GRAND TOTAL:</p>
+                <p class="total-value">$33.99</p>
+            </div>
+
+            <button class="checkout-btn">Finalize Order</button>
+        </aside>
+
+    </main>
+
+</body>
+</html>
